@@ -2,7 +2,7 @@
 name = "voxsave"
 version = "0.1.0"
 description = "Subtitle / text to MP3 desktop app using Microsoft Edge neural TTS"
-authors = ["joseph.han"]
+authors = ["CodingNow"]
 edition = "2021"
 
 [lib]
